@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Courier+Prime:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Courier Prime", "Courier New", Courier, monospace;
+  
+  --color-bg: #0A0F14;
+  --color-surface: #111820;
+  --color-surface-alt: #161E27;
+  --color-border: #1E2D3D;
+  --color-accent: #00D4FF;
+  --color-success: #00FF9D;
+  --color-danger: #FF4D6D;
+  --color-text: #CDD6E0;
+  --color-text-dim: #718096;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text font-sans antialiased overflow-hidden h-screen;
+  }
+}
+
+@layer utilities {
+  .geometric-grid {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    grid-template-rows: 64px 1fr 40px;
+  }
+}

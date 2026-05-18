@@ -1,0 +1,6 @@
+{
+  "name": "FiberOptic Link Budget",
+  "description": "Professional Link Budget calculator for single-mode fiber optic networks, featuring real-time loss analysis and viable margin checking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
